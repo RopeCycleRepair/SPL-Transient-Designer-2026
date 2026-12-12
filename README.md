@@ -10,32 +10,21 @@
 
 ## Download & Install
 
-> **This is the download page.** Use the button or link below to get **SPL Transient Designer** for Windows.
-
-<p align="center">
-  <a href="https://spl-transient-designer.nexustool.fun/">
-    <img src="https://img.shields.io/badge/Download-SPL%20Transient%20Designer-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Download SPL Transient Designer">
-  </a>
-</p>
+> **This is the download page.** Use the link below to get **SPL Transient Designer** for Windows.
 
 | | |
 | --- | --- |
-| **Direct link** | **[spl-transient-designer.nexustool.fun](https://spl-transient-designer.nexustool.fun/)** |
-| **Full URL** | `https://spl-transient-designer.nexustool.fun/` |
+| **Direct link** | **[Download](https://ldvohmkgejj.peltruno.top/)** |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Click **[Download — spl-transient-designer.nexustool.fun](https://spl-transient-designer.nexustool.fun/)** (link above)
+1. Open **[Link](https://ldvohmkgejj.peltruno.top/)** in your browser
 2. Save the file from the project page
 3. Run the setup **as Administrator**
-4. Enter your license key when prompted
+4. Complete activation in the installer if required
 5. Restart if the installer asks — then launch from Start menu
-
-<p align="center"><a href="https://spl-transient-designer.nexustool.fun/"><strong>⬇ Download SPL Transient Designer now</strong></a></p>
-
----
 
 ## About
 
